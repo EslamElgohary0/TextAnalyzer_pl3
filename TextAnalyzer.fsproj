@@ -1,0 +1,24 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="Types.fs" />
+    <Compile Include="Tokenizer.fs" />
+    <Compile Include="Analyzer.fs" />
+    <Compile Include="Theme.fs" />
+    <Compile Include="Widgets.fs" />
+    <Compile Include="Header.fs" />
+    <Compile Include="InputPanel.fs" />
+    <Compile Include="StatsPanel.fs" />
+    <Compile Include="FrequencyPanel.fs" />
+    <Compile Include="MainForm.fs" />
+    <Compile Include="Program.fs" />
+  </ItemGroup>
+
+</Project>
